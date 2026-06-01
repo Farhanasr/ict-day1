@@ -1,0 +1,18 @@
+h1{
+    text-align: center;
+    color: rgba(9, 40, 126, 0.815);
+    background-color: rgb(167, 167, 201);
+}
+img{
+    height: 800px;
+    width: 1350px;
+}
+h2{
+    background-color: rgb(153, 107, 196);
+}
+.head1{
+    border: 2px solid rgb(10, 10, 10);
+    margin: 20px;
+    padding: 30px;
+
+}
